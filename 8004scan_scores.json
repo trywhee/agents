@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-17T21:55:16.951099",
+  "timestamp": "2026-12-18T04:49:38.629800",
   "total_agents": 6,
   "agents": [
     {
       "success": true,
       "name": "Quantiva Intelligence",
       "agent_id": 22524,
-      "total_score": 91.93,
+      "total_score": 91.77,
       "average_score": 88.0,
       "total_feedbacks": 45
     },
