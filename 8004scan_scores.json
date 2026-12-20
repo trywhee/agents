@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-12-20T17:04:33.186218",
+  "timestamp": "2026-12-20T21:20:49.868512",
   "total_agents": 6,
   "agents": [
     {
       "success": true,
       "name": "Quantiva Intelligence",
       "agent_id": 22524,
-      "total_score": 91.78,
+      "total_score": 91.93,
       "average_score": 88.0,
       "total_feedbacks": 45
     },
@@ -14,7 +14,7 @@
       "success": true,
       "name": "Nexora Analytics AI",
       "agent_id": 22497,
-      "total_score": 92.07,
+      "total_score": 92.08,
       "average_score": 91.0,
       "total_feedbacks": 24
     },
